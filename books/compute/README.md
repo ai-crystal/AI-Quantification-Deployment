@@ -4,7 +4,7 @@
 
 本册讲GPU、CUDA 与算子性能。
 
-共 14 章 · 94 页
+共 14 章 · 90 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/AI-Quantification-Deployment/output/v2-compute.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
