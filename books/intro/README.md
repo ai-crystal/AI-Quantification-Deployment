@@ -4,7 +4,7 @@
 
 本册讲从模型文件到线上服务。
 
-共 28 章 · 146 页
+共 28 章
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/AI-Quantification-Deployment/output/v1-intro.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
